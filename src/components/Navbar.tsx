@@ -77,7 +77,7 @@ export default function Navbar() {
   
   <div className="w-16 h-16 relative scale-130 origin-left">
     <Image
-      src="/logo/logo.webp"
+      src="/logo/logo.jpg"
       alt="GTB College Logo"
       fill
       className="object-contain"
@@ -85,14 +85,14 @@ export default function Navbar() {
     />
   </div>
 
-  <div className="hidden lg:flex flex-col ml-2">
+  {/* <div className="hidden lg:flex flex-col ml-2">
     <span className="text-white font-serif text-lg leading-tight">
       GTB College
     </span>
     <span className="text-gold font-sans text-[10px] uppercase tracking-[0.2em] font-bold">
       Bilaspur
     </span>
-  </div>
+  </div> */}
 
 </Link>
 

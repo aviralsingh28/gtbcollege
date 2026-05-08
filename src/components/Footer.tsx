@@ -3,17 +3,11 @@ import { MapPin, Phone, Mail, Clock, ExternalLink, ArrowRight } from "lucide-rea
 import Image from "next/image";
 
 const footerLinks = {
-  "Academics & Admissions": [
-    { label: "Undergraduate Programs", href: "/academics" },
-    { label: "Postgraduate Programs", href: "/academics" },
-    { label: "Diploma Courses", href: "/academics" },
-    { label: "Admissions Process", href: "/admissions" },
-  ],
   "Campus & Life": [
-    { label: "About GTB College", href: "/about" },
+    { label: "About GTB College", href: "/about/introduction" },
     { label: "Infrastructure & Labs", href: "/infrastructure" },
     { label: "Photo Gallery", href: "/gallery" },
-    { label: "Faculty Directory", href: "/about#faculty" },
+    { label: "Faculty Directory", href: "/faculty" },
   ],
   "Related Institutions": [
     { label: "GTB College of Prof. & Tech. Ed.", href: "http://gtbpte.in/", external: true },
