@@ -106,6 +106,70 @@ export default function IntroductionPage() {
           </div>
         </div>
       </section>
+            {/* ── FAQs Section ─────────────────────────────────── */}
+<section className="py-20 px-4 md:px-8 bg-white">
+  <div className="max-w-4xl mx-auto text-center mb-12">
+    <h2 className="text-4xl md:text-5xl font-serif text-navy mb-4">
+      Frequently Asked Questions
+    </h2>
+    <p className="text-gray-600 text-lg">
+      Find answers to common queries about our courses, admissions, and scholarships.
+    </p>
+  </div>
+
+  <div className="max-w-4xl mx-auto space-y-6">
+
+    {/* FAQ Item */}
+    {[
+      {
+        q: "What courses are offered at GTB College?",
+        a: "We offer BCA (Bachelor of Computer Applications), PGDCA (Post Graduate Diploma in Computer Applications), and DCA (Diploma in Computer Applications).",
+      },
+      {
+        q: "What is the eligibility for BCA?",
+        a: "Students who have completed 10+2 (any stream) from a recognized board are eligible to apply for BCA.",
+      },
+      {
+        q: "Who can apply for PGDCA?",
+        a: "Graduates from any recognized university can apply for PGDCA.",
+      },
+      {
+        q: "Is there any scholarship available?",
+        a: "Yes, scholarships are provided as per Chhattisgarh Government norms. Students can apply through the official scholarship portal.",
+      },
+      {
+        q: "What is the admission process?",
+        a: "Students can apply online through the admission portal or visit the college campus for offline admission assistance.",
+      },
+      {
+        q: "What documents are required for admission?",
+        a: "Basic documents include 10th & 12th marksheets, transfer certificate, Aadhaar card, passport-size photos, and other documents as applicable.",
+      },
+      {
+        q: "Is placement assistance available?",
+        a: "Yes, the college provides guidance and support for placements and career opportunities.",
+      },
+    ].map((faq, index) => (
+      <details
+        key={index}
+        className="group border border-gray-200 rounded-lg p-6 bg-gray-50 transition-all duration-300"
+      >
+        <summary className="flex justify-between items-center cursor-pointer list-none">
+          <span className="text-lg font-semibold text-navy text-left">
+            {faq.q}
+          </span>
+          <span className="text-gold text-2xl transition-transform duration-300 group-open:rotate-45">
+            +
+          </span>
+        </summary>
+        <p className="mt-4 text-gray-600 text-left leading-relaxed">
+          {faq.a}
+        </p>
+      </details>
+    ))}
+
+  </div>
+</section>
     </>
   );
 }
