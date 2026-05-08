@@ -19,6 +19,9 @@ const lora = Lora({
 export const metadata: Metadata = {
   title: "GTB College - Excellence in Education",
   description: "Guru Teg Bahadur College, Bilaspur - Providing quality technical and professional education.",
+    icons: {
+    icon: "/logo/logo.jpg",
+  },
 };
 
 export default function RootLayout({
