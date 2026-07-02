@@ -56,9 +56,10 @@ export default function ContactPage() {
                 <div>
                   <h4 className="font-semibold text-navy">Address</h4>
                   <p className="text-gray-500 text-sm leading-relaxed">
-                    GTB College <br/>
-                    Beside Mishra Nursing Home, Near Aarav Construction, <br />
-                    Juni Line, Bilaspur (C.G) 495001
+                    GTB College <br/>  
+                    Nehru Nagar Behind Balram talkies, Archana Vihar Road,
+                    <br />
+                    Nehru Nagar, Bilaspur (C.G) 495001
                   </p>
                 </div>
               </div>
@@ -73,10 +74,11 @@ export default function ContactPage() {
     <p className="text-gray-500 text-sm space-y-1">
       
       <a
-        href="tel:07752299866"
+        href="tel:7415246253"
         className="block hover:text-gold transition-colors"
       >
-        07752 299866
+        74152 46253
+
       </a>
 
       <a
@@ -115,7 +117,7 @@ export default function ContactPage() {
           {/* RIGHT: Map */}
           <div className="w-full h-[400px] md:h-[500px] rounded-xl overflow-hidden shadow-lg border border-gray-200">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3697.148174713219!2d82.22976057484072!3d22.08215747984401!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a27e1b4c1450597%3A0x41d82242f19d0e5f!2sGTB%20College%20of%20Professional%20%26%20Technical%20Education!5e0!3m2!1sen!2sin!4v1778159494940!5m2!1sen!2sin"
+             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59153.42326210775!2d82.08541197398583!3d22.084419566802218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a280bc9d7863473%3A0x44703d75302d2755!2sGTB%20COLLEGE%20NEHRU%20NAGAR!5e0!3m2!1sen!2sin!4v1782991099523!5m2!1sen!2sin"
               width="100%"
               height="100%"
               loading="lazy"

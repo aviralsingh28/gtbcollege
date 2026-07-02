@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, ExternalLink, ArrowRight } from "lucide-react";
 import Image from "next/image";
-
+import { FaFacebookF } from "react-icons/fa";
 const footerLinks = {
   "Campus & Life": [
     { label: "About GTB College", href: "/about/introduction" },
@@ -12,6 +12,13 @@ const footerLinks = {
   "Related Institutions": [
     { label: "GTB College of Prof. & Tech. Ed.", href: "http://gtbpte.in/", external: true },
     { label: "GTB College of Education", href: "http://gtbcollegeofeducation.com/", external: true },
+  ],
+  Socials: [
+    {
+      icon: true,
+      href: "https://www.facebook.com/gtbcollegebilaspur/?modal=admin_todo_tour",
+      external: true,
+    },
   ],
 };
 
@@ -47,11 +54,14 @@ export default function Footer() {
             <div className="space-y-4 font-sans text-sm text-cream/80">
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="text-gold mt-0.5 shrink-0" />
-                <span className="leading-relaxed">Beside Mishra Nursing Home, Near Aarav Construction, Juni Line, Bilaspur (C.G) 495001</span>
+                <span className="leading-relaxed">
+NEHRU NAGAR
+Behind Balram talkies, Archana Vihar Road,
+Nehru Nagar, Bilaspur (C.G) 495001</span>
               </div>
               <a href="tel:07752299866" className="flex items-center gap-3 hover:text-gold transition-colors group">
                 <Phone size={18} className="text-gold shrink-0 group-hover:scale-110 transition-transform" />
-                <span>07752 299866 / 72409 99909</span>
+                <span>74152 46253 / 72409 99909</span>
               </a>
               <a href="mailto:info@gtbcollege.in" className="flex items-center gap-3 hover:text-gold transition-colors group">
                 <Mail size={18} className="text-gold shrink-0 group-hover:scale-110 transition-transform" />
@@ -69,29 +79,44 @@ export default function Footer() {
                   {title}
                 </h4>
                 <ul className="space-y-3">
-                  {links.map((link) => (
-                    <li key={link.label}>
-                      {"external" in link && link.external ? (
-                        <a
-                          href={link.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="group flex items-start gap-2 font-sans text-sm text-cream/70 hover:text-white transition-colors"
-                        >
-                          <ExternalLink size={14} className="text-gold/70 mt-0.5 shrink-0 group-hover:text-gold" />
-                          <span className="leading-snug">{link.label}</span>
-                        </a>
-                      ) : (
-                        <Link
-                          href={link.href}
-                          className="group flex items-center gap-2 font-sans text-sm text-cream/70 hover:text-white transition-colors"
-                        >
-                          <ArrowRight size={14} className="text-gold/0 -ml-4 group-hover:ml-0 group-hover:text-gold transition-all" />
-                          <span>{link.label}</span>
-                        </Link>
-                      )}
-                    </li>
-                  ))}
+                  {links.map((link, index) => (
+  <li key={index}>
+    {"icon" in link ? (
+      <a
+        href={link.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold/30 text-gold hover:bg-gold hover:text-navy-dark transition-all duration-300"
+      >
+        <FaFacebookF size={18} />
+      </a>
+    ) : "external" in link && link.external ? (
+      <a
+        href={link.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="group flex items-start gap-2 font-sans text-sm text-cream/70 hover:text-white transition-colors"
+      >
+        <ExternalLink
+          size={14}
+          className="text-gold/70 mt-0.5 shrink-0 group-hover:text-gold"
+        />
+        <span className="leading-snug">{link.label}</span>
+      </a>
+    ) : (
+      <Link
+        href={link.href}
+        className="group flex items-center gap-2 font-sans text-sm text-cream/70 hover:text-white transition-colors"
+      >
+        <ArrowRight
+          size={14}
+          className="text-gold/0 -ml-4 group-hover:ml-0 group-hover:text-gold transition-all"
+        />
+        <span>{link.label}</span>
+      </Link>
+    )}
+  </li>
+))}
                 </ul>
               </div>
             ))}
