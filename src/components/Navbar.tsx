@@ -50,9 +50,9 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center gap-6 ml-auto">
-            <a href="tel:07752299866" className="flex items-center gap-1.5 hover:text-gold transition-colors">
+            <a href="tel:7415246253" className="flex items-center gap-1.5 hover:text-gold transition-colors">
               <Phone size={12} />
-              <span>07752 299866</span>
+              <span>74152 46253</span>
             </a>
 
             <a href="mailto:info@gtbcollege.in" className="flex items-center gap-1.5 hover:text-gold transition-colors">

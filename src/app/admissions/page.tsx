@@ -162,7 +162,7 @@ export default function AdmissionsPage() {
               <div className="flex items-center gap-3">
                 <Phone size={16} className="text-[#c9a227] flex-shrink-0" />
                 <div>
-                  <a href="tel:07752299866" className="text-white text-sm hover:text-[#c9a227] transition-colors block">07752 299866</a>
+                  <a href="tel:7415246253" className="text-white text-sm hover:text-[#c9a227] transition-colors block">74152 46253</a>
                   <a href="tel:7240999909" className="text-white text-sm hover:text-[#c9a227] transition-colors block">72409 99909</a>
                 </div>
               </div>
